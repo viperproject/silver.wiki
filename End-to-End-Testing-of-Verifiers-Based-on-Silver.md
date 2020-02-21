@@ -226,7 +226,7 @@ The possibilities are listed below:
 * letwand.failed ("Referencing a wand might fail.")
 * heuristics.failed ("Applying heuristics failed.")
 
-### Strings for Error Reasons (corresponding messages shown in parentheses, for understanding)###
+### Strings for Error Reasons (corresponding messages shown in parentheses, for understanding) ###
 
 * internal (custom message)
 * feature.unsupported ("$offendingNode is not supported. $explanation")
