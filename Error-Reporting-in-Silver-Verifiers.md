@@ -31,7 +31,7 @@ to a source language verification error (with its own unique
 identifier), and can then generate a user-friendly error message if
 necessary. It is still useful to have unique identifiers for these
 source language errors for, e.g., testing purposes (see
-[testing](https://bitbucket.org/viperproject/silver/wiki/End-to-End%20Testing%20of%20Verifiers%20Based%20on%20Silver)).
+[testing](End-to-End-Testing-of-Verifiers-Based-on-Silver)).
 
 In most cases, it is convenient to attach the source language
 verification errors to proof obligations in the Silver program (e.g. to
