@@ -7,9 +7,9 @@ to do that. There are also utility classes and traits for parsing test
 annotations (see below) and similar things.
 
 A base test suite for Silver based verifiers (see
-[viper.silver.testing.SilSuite](https://bitbucket.org/viperproject/silver/src/tip/src/main/scala/viper/silver/testing/SilSuite.scala)
+[viper.silver.testing.SilSuite](https://github.com/viperproject/silver/tree/master/src/main/scala/viper/silver/testing/SilSuite.scala)
 which extends
-[viper.silver.testing.ResourceBasedTestSuite](https://bitbucket.org/viperproject/silver/src/tip/src/main/scala/viper/silver/testing/ResourceBasedTestSuite.scala))
+[viper.silver.testing.ResourceBasedTestSuite](https://github.com/viperproject/silver/tree/master/src/main/scala/viper/silver/testing/ResourceBasedTestSuite.scala))
 creates a ScalaTest unit test for each Silver file it finds in
 registered test directories. Each such unit test is tagged with the path
 of the file it corresponds to, relative to the test directory it was
