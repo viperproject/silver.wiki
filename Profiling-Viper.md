@@ -19,3 +19,7 @@ Here are some resources to profile Viper, tested on Ubuntu 22.04.
 
 ![Screenshot from 2023-04-05 16-31-18](https://user-images.githubusercontent.com/4523232/230129505-3b562d23-8324-4400-9ed6-58d6b9230e77.png)
 ![Screenshot from 2023-04-05 16-37-00](https://user-images.githubusercontent.com/4523232/230129603-e2e4c613-e6d1-4b01-b3dc-c534418c2b63.png)
+
+## Other tools
+* The [YourKit](https://www.yourkit.com/java/profiler)/[JProfiler](https://www.ej-technologies.com/products/jprofiler/overview.html) commercial profilers might be better than VisualVM, but they require a license. They provide free licenses for open-source projects, but only after adding their logo and link on the webpage of the project.
+
