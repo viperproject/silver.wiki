@@ -2,7 +2,7 @@ Here are some resources to profile Viper, tested on Ubuntu 22.04.
 
 ## VisualVM
 * [VisualVM](https://visualvm.github.io/) Can be used to profile **Java/Scala code**.
-* To profile Silicon it's important to launch VisualVM with 1G of stack space. This can be done writing `visualvm_default_options="$visualvm_default_options -J-Xss1G"` into `~/.visualvm/<version>/etc/visualvm.conf`.
+* To profile Silicon it's important to launch VisualVM with something like 1GB of stack space. This can be done by writing `visualvm_default_options="$visualvm_default_options -J-Xss1G"` into `~/.visualvm/<version>/etc/visualvm.conf`.
 
 ![image](https://user-images.githubusercontent.com/4523232/230132256-fc9857f7-e3a1-462d-8121-5f20f6f87013.png)
 
